@@ -4,7 +4,7 @@
 
 ## Introduction
 
-Netbackup is a CLI front-end for different backup programs (rsync, rdiff-backup, rclone, restic, and borg). It simplifies the task of making local and remote backups by standardizing multiple backup methods into a single program and configuration.
+`netbackup` is a CLI front-end for different backup programs (rsync, rdiff-backup, rclone, restic, and borg). It simplifies the task of making local and remote backups by standardizing multiple backup methods into a single program and configuration.
 
 Netbackup eliminates the need for many different shell scripts with obscure options and ad-hoc commands, or long and unreadable invocations of rsync/rdiff-backup/rclone from your cron configuration. Most configuration options are read from config files, which could be kept under version control.  Netbackup also provides automatic logging of your backup results, with standardized log file names.
 
